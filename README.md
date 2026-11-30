@@ -1,6 +1,6 @@
-# Little Wonders · quiz video host 2
+# Little Wonders · quiz video host 3
 
-Second public GitHub Pages repo for the mp4 files of the **Video Quizzes** section of the Little Wonders Everyday Series web app. The first host, `lw-video-quizzes`, is about 960 MB and full.
+Third public GitHub Pages repo for the mp4 files of the **Video Quizzes** section of the Little Wonders Everyday Series web app (ages 5-9 quizzes). The earlier hosts, `lw-video-quizzes` and `lw-video-quizzes-2`, are close to full.
 
 - Web app players: https://littlewondersesl-max.github.io/lw-everyday-lvofgqp/video-quizzes/
 - Video files: https://littlewondersesl-max.github.io/lw-video-quizzes-3/<slug>/video.mp4
